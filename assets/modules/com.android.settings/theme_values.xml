@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 纵横天下 · 设置 -->
+<MIUI_Theme_Values>
+    <color name="settings_title_color">#FFF5E9C9</color>
+    <color name="settings_summary_color">#FF9A8F7A</color>
+    <color name="settings_accent_color">#FFD9B36A</color>
+    <color name="switch_on_color">#FFD9B36A</color>
+</MIUI_Theme_Values>

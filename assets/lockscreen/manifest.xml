@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 山河入梦 · 百变锁屏：盖聂壁纸 + 月光呼吸/薄雾流动/松针飘落 + 时钟日期签名 -->
+<Lockscreen version="1" frameRate="10" screenWidth="1440" useVariableUpdater="DateTime.Minute">
+    <Wallpaper src="wallpaper.jpg"/>
+    <!-- 月光呼吸：月亮位置柔光，6秒周期明暗 -->
+    <Image x="360" y="620" w="720" h="720" src="glow.png">
+        <AlphaAnimation>
+            <Alpha a="70" time="0"/>
+            <Alpha a="150" time="3000"/>
+            <Alpha a="70" time="6000"/>
+        </AlphaAnimation>
+    </Image>
+    <!-- 薄雾流动：两层雾带缓慢横移 -->
+    <Image x="-360" y="1500" w="1800" h="360" src="mist.png" alpha="150">
+        <PositionAnimation>
+            <Position x="0" y="0" time="0"/>
+            <Position x="300" y="24" time="14000"/>
+            <Position x="0" y="0" time="28000"/>
+        </PositionAnimation>
+    </Image>
+    <Image x="-200" y="2050" w="1800" h="360" src="mist.png" alpha="110">
+        <PositionAnimation>
+            <Position x="240" y="0" time="0"/>
+            <Position x="-160" y="-20" time="18000"/>
+            <Position x="240" y="0" time="36000"/>
+        </PositionAnimation>
+    </Image>
+    <!-- 松针飘落：三簇松针不同周期下落旋转 -->
+    <Image x="1080" y="1750" w="72" h="72" src="needle.png" alpha="190">
+        <PositionAnimation>
+            <Position x="0" y="0" time="0"/>
+            <Position x="-220" y="760" time="9000"/>
+            <Position x="-220" y="760" time="11000"/>
+        </PositionAnimation>
+        <RotationAnimation>
+            <Rotation angle="0" time="0"/>
+            <Rotation angle="140" time="9000"/>
+        </RotationAnimation>
+    </Image>
+    <Image x="1180" y="1500" w="56" h="56" src="needle.png" alpha="150">
+        <PositionAnimation>
+            <Position x="0" y="0" time="0"/>
+            <Position x="-300" y="980" time="13000"/>
+            <Position x="-300" y="980" time="16000"/>
+        </PositionAnimation>
+        <RotationAnimation>
+            <Rotation angle="30" time="0"/>
+            <Rotation angle="210" time="13000"/>
+        </RotationAnimation>
+    </Image>
+    <Image x="240" y="1900" w="60" h="60" src="needle.png" alpha="140">
+        <PositionAnimation>
+            <Position x="0" y="0" time="0"/>
+            <Position x="180" y="640" time="11000"/>
+            <Position x="180" y="640" time="14000"/>
+        </PositionAnimation>
+        <RotationAnimation>
+            <Rotation angle="-20" time="0"/>
+            <Rotation angle="110" time="11000"/>
+        </RotationAnimation>
+    </Image>
+    <Text x="720" y="420" size="210" color="#FF344E55" align="center" textExp="formatDate('HH:mm', #time_sys)"/>
+    <Text x="720" y="510" size="64" color="#FF78999B" align="center" textExp="formatDate('M月d日 EEEE', #time_sys)"/>
+    <Text x="720" y="2900" size="52" color="#CCE8EDF0" align="center" textExp="'剑未出鞘，天下已静。'"/>
+</Lockscreen>

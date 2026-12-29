@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 纵横天下 · 短信 -->
+<MIUI_Theme_Values>
+    <color name="message_text_color_in">#FFF5E9C9</color>
+    <color name="message_text_color_out">#FF1A1408</color>
+    <color name="conversation_title_color">#FFF5E9C9</color>
+    <color name="conversation_summary_color">#FF9A8F7A</color>
+</MIUI_Theme_Values>

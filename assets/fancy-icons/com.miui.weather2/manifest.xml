@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 纵横天下 动态天气图标：显示实时温度与天气现象，无数据时显示占位 -->
+<Icon version="1" frameRate="0" width="168" height="168" useVariableUpdater="DateTime.Hour">
+    <VariableBinders>
+        <ContentProviderBinder uri="content://weather/weather" columns="city_name,temperature,description,weather_type" countName="hasweather">
+            <Variable name="weather_location" type="string" column="city_name"/>
+            <Variable name="weather_temperature" type="string" column="temperature"/>
+            <Variable name="weather_description" type="string" column="description"/>
+            <Variable name="weather_id" type="int" column="weather_type"/>
+        </ContentProviderBinder>
+    </VariableBinders>
+    <Image x="0" y="0" w="168" h="168" src="bg.png"/>
+    <Text x="84" y="118" size="44" color="#FFF5E9C9" align="center" visibility="#hasweather" textExp="@weather_temperature"/>
+    <Text x="84" y="148" size="24" color="#FFE8D6A8" align="center" visibility="#hasweather" textExp="@weather_description"/>
+    <Text x="84" y="132" size="30" color="#FFE8D6A8" align="center" visibility="1-#hasweather" textExp="'天气'"/>
+</Icon>

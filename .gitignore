@@ -1,0 +1,3 @@
+dist/*.mtz
+__pycache__/
+.DS_Store

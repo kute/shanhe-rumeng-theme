@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 纵横天下 · 控制中心/通知栏：深墨底 + 描金强调。只改颜色，不改布局尺寸。 -->
+<MIUI_Theme_Values>
+    <color name="qs_tile_label_color">#FFF5E9C9</color>
+    <color name="qs_tile_label_color_off">#FF9A8F7A</color>
+    <color name="qs_detail_title_color">#FFF5E9C9</color>
+    <color name="notification_title_color">#FFF5E9C9</color>
+    <color name="notification_content_color">#FFCFC4A8</color>
+    <color name="status_bar_clock_color">#FFF5E9C9</color>
+    <color name="miui_volume_progress_color">#FFD9B36A</color>
+    <color name="qs_brightness_progress_color">#FFD9B36A</color>
+</MIUI_Theme_Values>

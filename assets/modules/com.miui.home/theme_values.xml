@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 纵横天下 · 桌面（Dock/搜索框/文件夹） -->
+<MIUI_Theme_Values>
+    <color name="launcher_icon_title_color">#FFF5E9C9</color>
+    <color name="folder_title_color">#FFF5E9C9</color>
+    <color name="search_bar_text_color">#FFCFC4A8</color>
+</MIUI_Theme_Values>

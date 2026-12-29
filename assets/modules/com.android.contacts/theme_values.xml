@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 纵横天下 · 拨号/通讯录 -->
+<MIUI_Theme_Values>
+    <color name="dialpad_number_color">#FFF5E9C9</color>
+    <color name="dialpad_letter_color">#FF9A8F7A</color>
+    <color name="contacts_list_name_color">#FFF5E9C9</color>
+    <color name="contacts_list_number_color">#FF9A8F7A</color>
+    <color name="call_button_color">#FFD9B36A</color>
+</MIUI_Theme_Values>

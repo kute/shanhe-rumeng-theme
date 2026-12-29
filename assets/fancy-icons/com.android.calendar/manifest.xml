@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 纵横天下 动态日历图标：显示月 / 日 / 星期 -->
+<Icon version="1" frameRate="0" width="168" height="168" useVariableUpdater="DateTime.Day">
+    <Image x="0" y="0" w="168" h="168" src="bg.png"/>
+    <Text x="84" y="38" size="26" color="#FFD9B36A" align="center" textExp="#month1 + '月'"/>
+    <Text x="84" y="96" size="64" color="#FFF5E9C9" align="center" textExp="#date"/>
+    <Text x="84" y="138" size="24" color="#FFE8D6A8" align="center" textExp="formatDate('EEEE', #time_sys)"/>
+</Icon>
