@@ -403,10 +403,19 @@ def main():
     # Preview pages shown in the theme app: lockscreen with clock,
     # launcher with real icons + dock, and a full 60-icon overview.
     from PIL import ImageFont
+    def _load(candidates, size):
+        for path in candidates:
+            if Path(path).exists():
+                return ImageFont.truetype(path, size)
+        return ImageFont.load_default(size)
     def _font(size):
-        return ImageFont.truetype("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc", size)
+        return _load(["/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+                      "/System/Library/Fonts/PingFang.ttc",
+                      "/System/Library/Fonts/STHeiti Medium.ttc"], size)
     def _serif(size):
-        return ImageFont.truetype("/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc", size)
+        return _load(["/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+                      "/System/Library/Fonts/Supplemental/Songti.ttc",
+                      "/System/Library/Fonts/PingFang.ttc"], size)
     lock_prev = lock.resize((540, 1200)).copy()
     d = ImageDraw.Draw(lock_prev)
     d.text((270, 150), "21:49", font=_font(84), fill=(28, 48, 56), anchor="mm")

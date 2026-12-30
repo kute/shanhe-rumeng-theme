@@ -39,6 +39,8 @@
 | `shanhe-rumeng-autumn.mtz`（秋） | 少司命 | 卫庄 |
 | `shanhe-rumeng-winter.mtz`（冬） | 雪女 | 高渐离 |
 
+下载：到本仓库 [Releases](../../releases) 下载 `.mtz` 安装包（由 GitHub Actions 自动构建发布），或按下方「构建」自行打包。
+
 导入方法：「主题壁纸」→ 我的 → 导入主题，选择 `.mtz` 文件（确认扩展名为 `.mtz`，聊天附件下载可能丢扩展名，需改回）。
 
 
