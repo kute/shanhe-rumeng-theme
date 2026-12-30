@@ -25,7 +25,11 @@ def jpeg(path, size=None, q=90):
     im = Image.open(ROOT / path).convert("RGB")
     if size: im = im.resize(size, Image.LANCZOS)
     buf = io.BytesIO(); im.save(buf, "JPEG", quality=q); return buf.getvalue()
-src = zipfile.ZipFile(ROOT / "dist/shanhe-rumeng-v2.2.mtz")
+mains = sorted((ROOT / "dist").glob("shanhe-rumeng-v*.mtz"),
+               key=lambda p: p.stat().st_mtime)
+if not mains:
+    raise SystemExit("dist/ 下没有主包，先运行 python3 scripts/build.py")
+src = zipfile.ZipFile(mains[-1])
 for slug, title, lock, home, sig in COMBOS:
     out = ROOT / f"dist/shanhe-rumeng-{slug}.mtz"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
