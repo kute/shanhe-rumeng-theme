@@ -41,7 +41,6 @@
 
 导入方法：「主题壁纸」→ 我的 → 导入主题，选择 `.mtz` 文件（确认扩展名为 `.mtz`，聊天附件下载可能丢扩展名，需改回）。
 
-> 注意：非商店自制主题在真机点「应用」时会被下载权益拦截（`downloadRight|402`），需小米主题设计师账号通过后应用，或用官方主题编辑器 USB 调试推送。导入与预览不受影响。
 
 ## 色板（深黛青定版）
 
@@ -65,6 +64,8 @@ pip install Pillow
 python3 scripts/build.py         # 主包 dist/shanhe-rumeng-v0.0.1.mtz
 python3 scripts/build_combos.py  # 4 组合包 + 4 四季包
 python3 scripts/preview_all.py   # 11 屏预览图 docs/previews-all/
+python3 scripts/preview_icons.py    # 60 图标预览 docs/previews-icons.jpg
+python3 scripts/preview_packages.py # 九套安装包预览 docs/previews-packages.jpg
 ```
 
 构建脚本只依赖 Pillow。图标从设计稿按实际边界检测切图（自动去投影白边），系统模块 drawable 与预览图均由脚本生成，可复现。
@@ -79,8 +80,10 @@ assets/
   fancy-icons/     动态日历 / 天气 MAML 与四季场景图
   lockscreen/      百变锁屏 MAML 与动画资源
   modules/         6 个系统模块 theme_values.xml
-scripts/           build.py / build_combos.py / preview_all.py
-docs/              设计文档、模块清单、路线图、预览图
+scripts/           build.py / build_combos.py / preview_all.py / preview_icons.py / preview_packages.py
+docs/              设计文档、模块清单、预览图
+PRINCIPLES.md      设计原则（P1–P8）
+GOALS.md           项目目标（G1–G4）
 dist/              构建产物（.mtz，不入库）
 ```
 
